@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="num" >
+    <button onclick="add()" >click</button>
+    <h1 id="result"></h1>
+    <div id="divID">
+
+    </div>
+    <script >
+        console.log("javascript")
+        function add(){
+       let x =  document.getElementById("num").value
+       console.log(x)
+       
+       document.getElementById("result").textContent = `the value is ${x}`
+       let divtag1 = document.getElementById("result")
+       divtag1.appendChild(x)
+       document.bgColor="blue"
+       let y =document.createElement("button")
+       console.log(y)
+       y.innerHTML="click"
+       let divtag = document.getElementById("divID")
+       divtag.appendChild(y)
+
+
+        }
+
+    </script>
+</body>
+</html>
